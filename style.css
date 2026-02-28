@@ -1,0 +1,101 @@
+*{
+    margin: 0;
+    padding: 0;
+    
+}
+.font-open-sans {
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+nav .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 120px 16px 120px; 
+    background-color: #c9edff;    
+}
+nav .menu {
+    display: flex;
+    gap : 32px;
+    list-style:     none ;
+}
+nav .menu li a {
+   font-size: 20px ;
+   text-decoration:     none ;
+   color: #000000;
+   font-size: 16px;
+   font-size: medium;
+}nav .menu li a:hover {
+    color: #f7b149;
+}
+nav .btn {
+    padding: 8px 16px;
+    background-color: #469165;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.banner-container .banner-content{
+    position: absolute;
+    text-align: center;
+    justify-content: center;
+    padding-left:   450px;
+    padding-top:  230px;
+}
+.banner-container .banner-content h1 {
+   color: white;
+   font-size: 72px;
+   font-weight: bold;
+   padding-bottom: 16px;
+}
+.heading-style {
+     font-size: 72px;
+   font-weight: bold;
+   color: #30B868;
+}
+.banner-container .banner-content p {
+    color: white;
+    font-size: 18px;
+   font-weight: normal;
+   line-height: 24px;
+   padding-bottom: 16px;
+}
+.banner-container .banner-button1 {
+    color: white;
+    width: 251px;
+    height: 52px;
+    background-color: #469165;
+    font-size: 16px;
+    font-weight: 600px;
+    border: none;
+    border-radius: 4px;
+}
+.banner-container .banner-button2 {
+    color: white;
+    width: 251px;
+    height: 52px;
+    background-color: transparent;
+    font-size: 16px;
+    font-weight: 600px;
+    border: 2px solid white;
+    border-radius: 4px;
+}
+.banner-container .banner-button1:hover {
+    background-color: #30B868;
+}
+.banner-container .banner-button2:hover {
+    background-color: white;
+    color: #469165;
+}
+.banner-container .heading-button {
+    color: #30B868;
+    width: 251px;
+    height: 52px;
+    background-color: white;
+    font-size: 16px;
+    font-weight: 600px;
+    border: 2px solid white;
+    border-radius: 30px;
+    margin-bottom: 16px;
+}
