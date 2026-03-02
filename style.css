@@ -212,5 +212,43 @@ color: #627382;
 .third-part-container {
     margin: 120px;
 }
+#forth-part {
+    margin-top: 40px;
+}
+.forth-part-container {
+    background-color: #F7F6F2;
+    width: 1360px;
+    align-items: center;
+    justify-content: center;
+    height: 384px;
+    text-align: center;
+    margin: 120px;
+    
+}
+.forth-part-container h2 {
+    font-size: 40px;
+    font-weight: bold;
+    color: black;
+    padding-top: 80px;
+    margin-bottom: 16px;
+}
+.forth-part-container p {
+    font-size: 16px;
+    font-weight: normal;
+    color: #627382;
+    margin-bottom: 16px;
+}
+.forth-part-container .forth-part-button {
+    color: white;
+    width: 194px;
+    height: 52px;
+    background-color: #469165;
+    font-size: 16px;
+    font-weight: 600px;
+    border: none;
+    border-radius: 4px;
+    margin-bottom: 16px;
+}
+
 
 
