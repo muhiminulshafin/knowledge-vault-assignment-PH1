@@ -99,3 +99,118 @@ nav .btn {
     border-radius: 30px;
     margin-bottom: 16px;
 }
+#second-part {
+    margin-top: 40px;
+}
+ 
+#second-part .second-part-container h2 {
+
+font-size: 48px;
+font-weight: bold;
+text-align: center;
+
+}
+#second-part .second-part-container .second-part-para {
+
+font-size: 18px;
+font-weight: normal;
+text-align: center;
+margin-top:         16px;
+color: #627382;
+}
+#second-part .card {
+   
+    width: 322px;
+    height: 250px;
+     display: flex;
+  /* justify-content: space-between;  */
+  /* align-items: center;   */
+  /* text-align: center; */
+  margin-left: 70px;
+  border-radius: 5px;
+  gap: 230px;
+   box-shadow:   0 4px 8px rgba(0, 0, 0, 0.3);
+   margin-top:  50px;
+  
+}
+  
+  
+.red-round {
+    background-color: #F95555;
+    border: none;
+     width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-left: 125px;
+  margin-top:   30px;
+
+}
+
+ /* .card-design img {
+    position:   absolute;     
+   padding-right: -40px;
+
+} */
+ .card-design h3 {
+   font-size:   24px;
+   font-weight: 600;
+   color: black;
+   margin-left:     30px;
+   
+}
+#second-part .card-design p {
+   font-size:   18px;
+   font-weight: normal;
+   color: #627382;
+    padding-left: 30px;
+    text-align: center;
+}
+#third-part {
+    margin-top: 40px;
+}   
+#third-part .third-part-container {
+    display: flex;
+}
+#third-part .third-part-writing {
+    padding-top:    200px;
+    padding-left: 30px;
+}
+
+.third-part-writing ul {
+    list-style: none;
+}
+.third-part-writing .green-writing
+{
+    color: #469165;
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom:  16px;
+
+}
+.third-part-writing h2 {
+    font-size: 48px;
+    font-weight: bold;
+    color: black;
+    margin-bottom: 16px;
+}
+.third-part-writing p {
+    
+    font-size: 18px;
+    font-weight: normal;
+    color: #627382;
+    margin-bottom: 16px;
+}
+.third-part-writing ul li {
+    font-size: 16px;
+    font-weight: medium;
+    color: black;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 8px;
+}
+.third-part-container {
+    margin: 120px;
+}
+
+
