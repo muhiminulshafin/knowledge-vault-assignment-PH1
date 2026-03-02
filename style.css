@@ -249,6 +249,41 @@ color: #627382;
     border-radius: 4px;
     margin-bottom: 16px;
 }
+footer .social-link img{
+    width: 20px;
+    height: 20px;
+    margin-right: 7px;
+    margin-top: 20px;
+    
+}
+footer .image-part {
+    display: flex;
+    justify-content: space-between;
+    margin: 120px;
+    padding-top:    80px;
 
+}
+footer .footer-part{
+    background-color: #001931;
+    width: 1600px;
+    height: 348px;
+}
+footer .image-part p {
+    color: white;
+    font-size: 20px;
+    
+}
+footer hr {
+    border: none;
+    border-top: 1px solid #627382;
+    margin-left: 120px;
+    margin-right: 120px;
+}
+footer .copyright {
+    color: white;
+    font-size: 16px;
+    text-align: center;
+    padding-top: 16px;
+}
 
 
